@@ -1,2 +1,2 @@
-# TES-SATU-DUA
+# Praktikum 01
 Tes Tes Tes
